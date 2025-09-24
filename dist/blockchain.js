@@ -1,9 +1,3 @@
-/**
- * @fileoverview This file defines the Blockchain class, which is the core of the blockchain implementation.
- * It manages the chain of blocks, the mempool of pending transactions, and the state of the blockchain.
- */
-import fs from "node:fs";
-import path from "node:path";
 import crypto from "node:crypto";
 import { State, applyBlock } from "./state.js";
 import { buildBlock } from "./block.js";
@@ -397,23 +391,6 @@ export class Blockchain {
         return await this.db.getStats();
     }
     /**
-     * Graceful shutdown
-     */
-    async shutdown() {
-        try {
-            logger.info('Shutting down blockchain');
-            // Save current mempool
-            const mempoolPath = path.join(this.cfg.dataDir, this.cfg.chainId, 'mempool.json');
-            fs.writeFileSync(mempoolPath, JSON.stringify(this.mempool, (key, value) => typeof value === 'bigint' ? value.toString() : value, 2));
-            // Close database
-            await this.db.close();
-            logger.info('Blockchain shutdown complete');
-        }
-        catch (error) {
-            logger.error('Blockchain shutdown error', { error });
-        }
-    }
-    /**
      * Subscribe to block events
      */
     subscribeToBlocks(callback) {
@@ -448,6 +425,23 @@ export class Blockchain {
      */
     unsubscribeFromEvents(callback) {
         this.subscribers.events = this.subscribers.events.filter(cb => cb !== callback);
+    }
+    /**
+     * Shutdown the blockchain and close the database
+     */
+    async shutdown() {
+        logger.info('Shutting down blockchain');
+        try {
+            // Close the database connection
+            if (this.db) {
+                await this.db.close();
+            }
+            logger.info('Blockchain shutdown complete');
+        }
+        catch (error) {
+            logger.error('Error during blockchain shutdown', { error });
+            throw error;
+        }
     }
     /**
      * Notify subscribers about a new block
