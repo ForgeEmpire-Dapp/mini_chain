@@ -27213,3 +27213,250 @@
 {"blockHeight":2837,"gasUsed":"0","level":"info","message":"Block built","service":"forge-mini-chain","timestamp":"2025-09-24T06:41:48.413Z","txCount":0}
 {"blockHeight":2837,"level":"info","message":"Adding block to chain","service":"forge-mini-chain","timestamp":"2025-09-24T06:41:48.431Z","txCount":0}
 {"blockHeight":2837,"gasUsed":"0","level":"info","message":"Block added successfully","poolSize":0,"service":"forge-mini-chain","timestamp":"2025-09-24T06:41:48.480Z","txCount":0}
+{"blockHeight":2838,"gasUsed":"0","level":"info","message":"Block built","service":"forge-mini-chain","timestamp":"2025-09-24T06:41:48.921Z","txCount":0}
+{"blockHeight":2838,"level":"info","message":"Adding block to chain","service":"forge-mini-chain","timestamp":"2025-09-24T06:41:48.925Z","txCount":0}
+{"blockHeight":2838,"gasUsed":"0","level":"info","message":"Block added successfully","poolSize":0,"service":"forge-mini-chain","timestamp":"2025-09-24T06:41:48.932Z","txCount":0}
+{"blockHeight":2839,"gasUsed":"0","level":"info","message":"Block built","service":"forge-mini-chain","timestamp":"2025-09-24T06:41:49.425Z","txCount":0}
+{"blockHeight":2839,"level":"info","message":"Adding block to chain","service":"forge-mini-chain","timestamp":"2025-09-24T06:41:49.429Z","txCount":0}
+{"blockHeight":2839,"gasUsed":"0","level":"info","message":"Block added successfully","poolSize":0,"service":"forge-mini-chain","timestamp":"2025-09-24T06:41:49.447Z","txCount":0}
+{"blockHeight":2840,"gasUsed":"0","level":"info","message":"Block built","service":"forge-mini-chain","timestamp":"2025-09-24T06:41:49.935Z","txCount":0}
+{"blockHeight":2840,"level":"info","message":"Adding block to chain","service":"forge-mini-chain","timestamp":"2025-09-24T06:41:49.946Z","txCount":0}
+{"blockHeight":2840,"gasUsed":"0","level":"info","message":"Block added successfully","poolSize":0,"service":"forge-mini-chain","timestamp":"2025-09-24T06:41:49.960Z","txCount":0}
+{"blockHeight":2841,"gasUsed":"0","level":"info","message":"Block built","service":"forge-mini-chain","timestamp":"2025-09-24T06:41:50.439Z","txCount":0}
+{"blockHeight":2841,"level":"info","message":"Adding block to chain","service":"forge-mini-chain","timestamp":"2025-09-24T06:41:50.442Z","txCount":0}
+{"blockHeight":2841,"gasUsed":"0","level":"info","message":"Block added successfully","poolSize":0,"service":"forge-mini-chain","timestamp":"2025-09-24T06:41:50.445Z","txCount":0}
+{"blockHeight":2842,"gasUsed":"0","level":"info","message":"Block built","service":"forge-mini-chain","timestamp":"2025-09-24T06:41:50.950Z","txCount":0}
+{"blockHeight":2842,"level":"info","message":"Adding block to chain","service":"forge-mini-chain","timestamp":"2025-09-24T06:41:50.958Z","txCount":0}
+{"blockHeight":2842,"gasUsed":"0","level":"info","message":"Block added successfully","poolSize":0,"service":"forge-mini-chain","timestamp":"2025-09-24T06:41:50.967Z","txCount":0}
+{"blockHeight":2843,"gasUsed":"0","level":"info","message":"Block built","service":"forge-mini-chain","timestamp":"2025-09-24T06:41:51.450Z","txCount":0}
+{"blockHeight":2843,"level":"info","message":"Adding block to chain","service":"forge-mini-chain","timestamp":"2025-09-24T06:41:51.462Z","txCount":0}
+{"blockHeight":2843,"gasUsed":"0","level":"info","message":"Block added successfully","poolSize":0,"service":"forge-mini-chain","timestamp":"2025-09-24T06:41:51.481Z","txCount":0}
+{"blockHeight":2844,"gasUsed":"0","level":"info","message":"Block built","service":"forge-mini-chain","timestamp":"2025-09-24T06:41:51.950Z","txCount":0}
+{"blockHeight":2844,"level":"info","message":"Adding block to chain","service":"forge-mini-chain","timestamp":"2025-09-24T06:41:51.961Z","txCount":0}
+{"blockHeight":2844,"gasUsed":"0","level":"info","message":"Block added successfully","poolSize":0,"service":"forge-mini-chain","timestamp":"2025-09-24T06:41:51.998Z","txCount":0}
+{"blockHeight":2845,"gasUsed":"0","level":"info","message":"Block built","service":"forge-mini-chain","timestamp":"2025-09-24T06:41:52.468Z","txCount":0}
+{"blockHeight":2845,"level":"info","message":"Adding block to chain","service":"forge-mini-chain","timestamp":"2025-09-24T06:41:52.592Z","txCount":0}
+{"blockHeight":2845,"gasUsed":"0","level":"info","message":"Block added successfully","poolSize":0,"service":"forge-mini-chain","timestamp":"2025-09-24T06:41:52.600Z","txCount":0}
+{"blockHeight":2846,"gasUsed":"0","level":"info","message":"Block built","service":"forge-mini-chain","timestamp":"2025-09-24T06:41:52.980Z","txCount":0}
+{"blockHeight":2846,"level":"info","message":"Adding block to chain","service":"forge-mini-chain","timestamp":"2025-09-24T06:41:52.990Z","txCount":0}
+{"blockHeight":2846,"gasUsed":"0","level":"info","message":"Block added successfully","poolSize":0,"service":"forge-mini-chain","timestamp":"2025-09-24T06:41:53.009Z","txCount":0}
+{"blockHeight":2847,"gasUsed":"0","level":"info","message":"Block built","service":"forge-mini-chain","timestamp":"2025-09-24T06:41:53.484Z","txCount":0}
+{"blockHeight":2847,"level":"info","message":"Adding block to chain","service":"forge-mini-chain","timestamp":"2025-09-24T06:41:53.492Z","txCount":0}
+{"blockHeight":2847,"gasUsed":"0","level":"info","message":"Block added successfully","poolSize":0,"service":"forge-mini-chain","timestamp":"2025-09-24T06:41:53.508Z","txCount":0}
+{"blockHeight":2848,"gasUsed":"0","level":"info","message":"Block built","service":"forge-mini-chain","timestamp":"2025-09-24T06:41:53.990Z","txCount":0}
+{"blockHeight":2848,"level":"info","message":"Adding block to chain","service":"forge-mini-chain","timestamp":"2025-09-24T06:41:53.999Z","txCount":0}
+{"blockHeight":2848,"gasUsed":"0","level":"info","message":"Block added successfully","poolSize":0,"service":"forge-mini-chain","timestamp":"2025-09-24T06:41:54.033Z","txCount":0}
+{"blockHeight":2849,"gasUsed":"0","level":"info","message":"Block built","service":"forge-mini-chain","timestamp":"2025-09-24T06:41:54.506Z","txCount":0}
+{"blockHeight":2849,"level":"info","message":"Adding block to chain","service":"forge-mini-chain","timestamp":"2025-09-24T06:41:54.526Z","txCount":0}
+{"blockHeight":2849,"gasUsed":"0","level":"info","message":"Block added successfully","poolSize":0,"service":"forge-mini-chain","timestamp":"2025-09-24T06:41:54.565Z","txCount":0}
+{"blockHeight":2850,"gasUsed":"0","level":"info","message":"Block built","service":"forge-mini-chain","timestamp":"2025-09-24T06:41:55.101Z","txCount":0}
+{"blockHeight":2850,"level":"info","message":"Adding block to chain","service":"forge-mini-chain","timestamp":"2025-09-24T06:41:55.564Z","txCount":0}
+{"blockHeight":2850,"gasUsed":"0","level":"info","message":"Block added successfully","poolSize":0,"service":"forge-mini-chain","timestamp":"2025-09-24T06:41:55.610Z","txCount":0}
+{"blockHeight":2851,"gasUsed":"0","level":"info","message":"Block built","service":"forge-mini-chain","timestamp":"2025-09-24T06:41:55.611Z","txCount":0}
+{"blockHeight":2851,"level":"info","message":"Adding block to chain","service":"forge-mini-chain","timestamp":"2025-09-24T06:41:55.622Z","txCount":0}
+{"blockHeight":2851,"gasUsed":"0","level":"info","message":"Block added successfully","poolSize":0,"service":"forge-mini-chain","timestamp":"2025-09-24T06:41:55.634Z","txCount":0}
+{"blockHeight":2852,"gasUsed":"0","level":"info","message":"Block built","service":"forge-mini-chain","timestamp":"2025-09-24T06:41:56.115Z","txCount":0}
+{"blockHeight":2852,"level":"info","message":"Adding block to chain","service":"forge-mini-chain","timestamp":"2025-09-24T06:41:56.123Z","txCount":0}
+{"blockHeight":2852,"gasUsed":"0","level":"info","message":"Block added successfully","poolSize":0,"service":"forge-mini-chain","timestamp":"2025-09-24T06:41:56.130Z","txCount":0}
+{"blockHeight":2853,"gasUsed":"0","level":"info","message":"Block built","service":"forge-mini-chain","timestamp":"2025-09-24T06:41:56.616Z","txCount":0}
+{"blockHeight":2853,"level":"info","message":"Adding block to chain","service":"forge-mini-chain","timestamp":"2025-09-24T06:41:56.621Z","txCount":0}
+{"blockHeight":2853,"gasUsed":"0","level":"info","message":"Block added successfully","poolSize":0,"service":"forge-mini-chain","timestamp":"2025-09-24T06:41:56.626Z","txCount":0}
+{"blockHeight":2854,"gasUsed":"0","level":"info","message":"Block built","service":"forge-mini-chain","timestamp":"2025-09-24T06:41:57.117Z","txCount":0}
+{"blockHeight":2854,"level":"info","message":"Adding block to chain","service":"forge-mini-chain","timestamp":"2025-09-24T06:41:57.123Z","txCount":0}
+{"blockHeight":2854,"gasUsed":"0","level":"info","message":"Block added successfully","poolSize":0,"service":"forge-mini-chain","timestamp":"2025-09-24T06:41:57.140Z","txCount":0}
+{"blockHeight":2855,"gasUsed":"0","level":"info","message":"Block built","service":"forge-mini-chain","timestamp":"2025-09-24T06:41:57.616Z","txCount":0}
+{"blockHeight":2855,"level":"info","message":"Adding block to chain","service":"forge-mini-chain","timestamp":"2025-09-24T06:41:57.626Z","txCount":0}
+{"blockHeight":2855,"gasUsed":"0","level":"info","message":"Block added successfully","poolSize":0,"service":"forge-mini-chain","timestamp":"2025-09-24T06:41:57.636Z","txCount":0}
+{"blockHeight":2856,"gasUsed":"0","level":"info","message":"Block built","service":"forge-mini-chain","timestamp":"2025-09-24T06:41:58.117Z","txCount":0}
+{"blockHeight":2856,"level":"info","message":"Adding block to chain","service":"forge-mini-chain","timestamp":"2025-09-24T06:41:58.121Z","txCount":0}
+{"blockHeight":2856,"gasUsed":"0","level":"info","message":"Block added successfully","poolSize":0,"service":"forge-mini-chain","timestamp":"2025-09-24T06:41:58.125Z","txCount":0}
+{"blockHeight":2857,"gasUsed":"0","level":"info","message":"Block built","service":"forge-mini-chain","timestamp":"2025-09-24T06:41:58.617Z","txCount":0}
+{"blockHeight":2857,"level":"info","message":"Adding block to chain","service":"forge-mini-chain","timestamp":"2025-09-24T06:41:58.623Z","txCount":0}
+{"blockHeight":2857,"gasUsed":"0","level":"info","message":"Block added successfully","poolSize":0,"service":"forge-mini-chain","timestamp":"2025-09-24T06:41:58.638Z","txCount":0}
+{"blockHeight":2858,"gasUsed":"0","level":"info","message":"Block built","service":"forge-mini-chain","timestamp":"2025-09-24T06:41:59.131Z","txCount":0}
+{"blockHeight":2858,"level":"info","message":"Adding block to chain","service":"forge-mini-chain","timestamp":"2025-09-24T06:41:59.134Z","txCount":0}
+{"blockHeight":2858,"gasUsed":"0","level":"info","message":"Block added successfully","poolSize":0,"service":"forge-mini-chain","timestamp":"2025-09-24T06:41:59.136Z","txCount":0}
+{"blockHeight":2859,"gasUsed":"0","level":"info","message":"Block built","service":"forge-mini-chain","timestamp":"2025-09-24T06:41:59.633Z","txCount":0}
+{"blockHeight":2859,"level":"info","message":"Adding block to chain","service":"forge-mini-chain","timestamp":"2025-09-24T06:41:59.635Z","txCount":0}
+{"blockHeight":2859,"gasUsed":"0","level":"info","message":"Block added successfully","poolSize":0,"service":"forge-mini-chain","timestamp":"2025-09-24T06:41:59.639Z","txCount":0}
+{"blockHeight":2860,"gasUsed":"0","level":"info","message":"Block built","service":"forge-mini-chain","timestamp":"2025-09-24T06:42:00.145Z","txCount":0}
+{"blockHeight":2860,"level":"info","message":"Adding block to chain","service":"forge-mini-chain","timestamp":"2025-09-24T06:42:00.148Z","txCount":0}
+{"blockHeight":2860,"gasUsed":"0","level":"info","message":"Block added successfully","poolSize":0,"service":"forge-mini-chain","timestamp":"2025-09-24T06:42:00.156Z","txCount":0}
+{"blockHeight":2861,"gasUsed":"0","level":"info","message":"Block built","service":"forge-mini-chain","timestamp":"2025-09-24T06:42:00.660Z","txCount":0}
+{"blockHeight":2861,"level":"info","message":"Adding block to chain","service":"forge-mini-chain","timestamp":"2025-09-24T06:42:00.665Z","txCount":0}
+{"blockHeight":2861,"gasUsed":"0","level":"info","message":"Block added successfully","poolSize":0,"service":"forge-mini-chain","timestamp":"2025-09-24T06:42:00.668Z","txCount":0}
+{"blockHeight":2862,"gasUsed":"0","level":"info","message":"Block built","service":"forge-mini-chain","timestamp":"2025-09-24T06:42:01.167Z","txCount":0}
+{"blockHeight":2862,"level":"info","message":"Adding block to chain","service":"forge-mini-chain","timestamp":"2025-09-24T06:42:01.187Z","txCount":0}
+{"blockHeight":2862,"gasUsed":"0","level":"info","message":"Block added successfully","poolSize":0,"service":"forge-mini-chain","timestamp":"2025-09-24T06:42:01.217Z","txCount":0}
+{"blockHeight":2863,"gasUsed":"0","level":"info","message":"Block built","service":"forge-mini-chain","timestamp":"2025-09-24T06:42:01.675Z","txCount":0}
+{"blockHeight":2863,"level":"info","message":"Adding block to chain","service":"forge-mini-chain","timestamp":"2025-09-24T06:42:01.682Z","txCount":0}
+{"blockHeight":2863,"gasUsed":"0","level":"info","message":"Block added successfully","poolSize":0,"service":"forge-mini-chain","timestamp":"2025-09-24T06:42:01.696Z","txCount":0}
+{"blockHeight":2864,"gasUsed":"0","level":"info","message":"Block built","service":"forge-mini-chain","timestamp":"2025-09-24T06:42:02.182Z","txCount":0}
+{"blockHeight":2864,"level":"info","message":"Adding block to chain","service":"forge-mini-chain","timestamp":"2025-09-24T06:42:02.188Z","txCount":0}
+{"blockHeight":2864,"gasUsed":"0","level":"info","message":"Block added successfully","poolSize":0,"service":"forge-mini-chain","timestamp":"2025-09-24T06:42:02.194Z","txCount":0}
+{"blockHeight":2865,"gasUsed":"0","level":"info","message":"Block built","service":"forge-mini-chain","timestamp":"2025-09-24T06:42:02.682Z","txCount":0}
+{"blockHeight":2865,"level":"info","message":"Adding block to chain","service":"forge-mini-chain","timestamp":"2025-09-24T06:42:02.687Z","txCount":0}
+{"blockHeight":2865,"gasUsed":"0","level":"info","message":"Block added successfully","poolSize":0,"service":"forge-mini-chain","timestamp":"2025-09-24T06:42:02.691Z","txCount":0}
+{"blockHeight":2866,"gasUsed":"0","level":"info","message":"Block built","service":"forge-mini-chain","timestamp":"2025-09-24T06:42:03.187Z","txCount":0}
+{"blockHeight":2866,"level":"info","message":"Adding block to chain","service":"forge-mini-chain","timestamp":"2025-09-24T06:42:03.192Z","txCount":0}
+{"blockHeight":2866,"gasUsed":"0","level":"info","message":"Block added successfully","poolSize":0,"service":"forge-mini-chain","timestamp":"2025-09-24T06:42:03.194Z","txCount":0}
+{"blockHeight":2867,"gasUsed":"0","level":"info","message":"Block built","service":"forge-mini-chain","timestamp":"2025-09-24T06:42:03.698Z","txCount":0}
+{"blockHeight":2867,"level":"info","message":"Adding block to chain","service":"forge-mini-chain","timestamp":"2025-09-24T06:42:03.727Z","txCount":0}
+{"blockHeight":2867,"gasUsed":"0","level":"info","message":"Block added successfully","poolSize":0,"service":"forge-mini-chain","timestamp":"2025-09-24T06:42:03.764Z","txCount":0}
+{"blockHeight":2868,"gasUsed":"0","level":"info","message":"Block built","service":"forge-mini-chain","timestamp":"2025-09-24T06:42:04.206Z","txCount":0}
+{"blockHeight":2868,"level":"info","message":"Adding block to chain","service":"forge-mini-chain","timestamp":"2025-09-24T06:42:04.214Z","txCount":0}
+{"blockHeight":2868,"gasUsed":"0","level":"info","message":"Block added successfully","poolSize":0,"service":"forge-mini-chain","timestamp":"2025-09-24T06:42:04.249Z","txCount":0}
+{"blockHeight":2869,"gasUsed":"0","level":"info","message":"Block built","service":"forge-mini-chain","timestamp":"2025-09-24T06:42:04.709Z","txCount":0}
+{"blockHeight":2869,"level":"info","message":"Adding block to chain","service":"forge-mini-chain","timestamp":"2025-09-24T06:42:04.714Z","txCount":0}
+{"blockHeight":2869,"gasUsed":"0","level":"info","message":"Block added successfully","poolSize":0,"service":"forge-mini-chain","timestamp":"2025-09-24T06:42:04.716Z","txCount":0}
+{"blockHeight":2870,"gasUsed":"0","level":"info","message":"Block built","service":"forge-mini-chain","timestamp":"2025-09-24T06:42:05.213Z","txCount":0}
+{"blockHeight":2870,"level":"info","message":"Adding block to chain","service":"forge-mini-chain","timestamp":"2025-09-24T06:42:05.221Z","txCount":0}
+{"blockHeight":2870,"gasUsed":"0","level":"info","message":"Block added successfully","poolSize":0,"service":"forge-mini-chain","timestamp":"2025-09-24T06:42:05.239Z","txCount":0}
+{"blockHeight":2871,"gasUsed":"0","level":"info","message":"Block built","service":"forge-mini-chain","timestamp":"2025-09-24T06:42:05.728Z","txCount":0}
+{"blockHeight":2871,"level":"info","message":"Adding block to chain","service":"forge-mini-chain","timestamp":"2025-09-24T06:42:05.732Z","txCount":0}
+{"blockHeight":2871,"gasUsed":"0","level":"info","message":"Block added successfully","poolSize":0,"service":"forge-mini-chain","timestamp":"2025-09-24T06:42:05.738Z","txCount":0}
+{"blockHeight":2872,"gasUsed":"0","level":"info","message":"Block built","service":"forge-mini-chain","timestamp":"2025-09-24T06:42:06.234Z","txCount":0}
+{"blockHeight":2872,"level":"info","message":"Adding block to chain","service":"forge-mini-chain","timestamp":"2025-09-24T06:42:06.239Z","txCount":0}
+{"blockHeight":2872,"gasUsed":"0","level":"info","message":"Block added successfully","poolSize":0,"service":"forge-mini-chain","timestamp":"2025-09-24T06:42:06.254Z","txCount":0}
+{"hasHead":true,"level":"info","message":"Health check performed","service":"forge-mini-chain","status":"ok","timestamp":"2025-09-24T06:42:06.589Z"}
+{"blockHeight":2873,"gasUsed":"0","level":"info","message":"Block built","service":"forge-mini-chain","timestamp":"2025-09-24T06:42:06.735Z","txCount":0}
+{"blockHeight":2873,"level":"info","message":"Adding block to chain","service":"forge-mini-chain","timestamp":"2025-09-24T06:42:06.744Z","txCount":0}
+{"blockHeight":2873,"gasUsed":"0","level":"info","message":"Block added successfully","poolSize":0,"service":"forge-mini-chain","timestamp":"2025-09-24T06:42:06.765Z","txCount":0}
+{"blockHeight":2874,"gasUsed":"0","level":"info","message":"Block built","service":"forge-mini-chain","timestamp":"2025-09-24T06:42:07.247Z","txCount":0}
+{"blockHeight":2874,"level":"info","message":"Adding block to chain","service":"forge-mini-chain","timestamp":"2025-09-24T06:42:07.250Z","txCount":0}
+{"blockHeight":2874,"gasUsed":"0","level":"info","message":"Block added successfully","poolSize":0,"service":"forge-mini-chain","timestamp":"2025-09-24T06:42:07.253Z","txCount":0}
+{"blockHeight":2875,"gasUsed":"0","level":"info","message":"Block built","service":"forge-mini-chain","timestamp":"2025-09-24T06:42:07.762Z","txCount":0}
+{"blockHeight":2875,"level":"info","message":"Adding block to chain","service":"forge-mini-chain","timestamp":"2025-09-24T06:42:07.795Z","txCount":0}
+{"blockHeight":2875,"gasUsed":"0","level":"info","message":"Block added successfully","poolSize":0,"service":"forge-mini-chain","timestamp":"2025-09-24T06:42:07.810Z","txCount":0}
+{"blockHeight":2876,"gasUsed":"0","level":"info","message":"Block built","service":"forge-mini-chain","timestamp":"2025-09-24T06:42:08.314Z","txCount":0}
+{"blockHeight":2876,"level":"info","message":"Adding block to chain","service":"forge-mini-chain","timestamp":"2025-09-24T06:42:08.564Z","txCount":0}
+{"blockHeight":2876,"gasUsed":"0","level":"info","message":"Block added successfully","poolSize":0,"service":"forge-mini-chain","timestamp":"2025-09-24T06:42:08.783Z","txCount":0}
+{"blockHeight":2877,"gasUsed":"0","level":"info","message":"Block built","service":"forge-mini-chain","timestamp":"2025-09-24T06:42:08.824Z","txCount":0}
+{"blockHeight":2877,"level":"info","message":"Adding block to chain","service":"forge-mini-chain","timestamp":"2025-09-24T06:42:08.846Z","txCount":0}
+{"blockHeight":2877,"gasUsed":"0","level":"info","message":"Block added successfully","poolSize":0,"service":"forge-mini-chain","timestamp":"2025-09-24T06:42:08.877Z","txCount":0}
+{"blockHeight":2878,"gasUsed":"0","level":"info","message":"Block built","service":"forge-mini-chain","timestamp":"2025-09-24T06:42:09.325Z","txCount":0}
+{"blockHeight":2878,"level":"info","message":"Adding block to chain","service":"forge-mini-chain","timestamp":"2025-09-24T06:42:09.329Z","txCount":0}
+{"blockHeight":2878,"gasUsed":"0","level":"info","message":"Block added successfully","poolSize":0,"service":"forge-mini-chain","timestamp":"2025-09-24T06:42:09.332Z","txCount":0}
+{"blockHeight":2879,"gasUsed":"0","level":"info","message":"Block built","service":"forge-mini-chain","timestamp":"2025-09-24T06:42:09.835Z","txCount":0}
+{"blockHeight":2879,"level":"info","message":"Adding block to chain","service":"forge-mini-chain","timestamp":"2025-09-24T06:42:09.840Z","txCount":0}
+{"blockHeight":2879,"gasUsed":"0","level":"info","message":"Block added successfully","poolSize":0,"service":"forge-mini-chain","timestamp":"2025-09-24T06:42:09.842Z","txCount":0}
+{"blockHeight":2880,"gasUsed":"0","level":"info","message":"Block built","service":"forge-mini-chain","timestamp":"2025-09-24T06:42:10.339Z","txCount":0}
+{"blockHeight":2880,"level":"info","message":"Adding block to chain","service":"forge-mini-chain","timestamp":"2025-09-24T06:42:10.344Z","txCount":0}
+{"blockHeight":2880,"gasUsed":"0","level":"info","message":"Block added successfully","poolSize":0,"service":"forge-mini-chain","timestamp":"2025-09-24T06:42:10.353Z","txCount":0}
+{"blockHeight":2881,"gasUsed":"0","level":"info","message":"Block built","service":"forge-mini-chain","timestamp":"2025-09-24T06:42:10.847Z","txCount":0}
+{"blockHeight":2881,"level":"info","message":"Adding block to chain","service":"forge-mini-chain","timestamp":"2025-09-24T06:42:10.850Z","txCount":0}
+{"blockHeight":2881,"gasUsed":"0","level":"info","message":"Block added successfully","poolSize":0,"service":"forge-mini-chain","timestamp":"2025-09-24T06:42:10.852Z","txCount":0}
+{"blockHeight":2882,"gasUsed":"0","level":"info","message":"Block built","service":"forge-mini-chain","timestamp":"2025-09-24T06:42:11.346Z","txCount":0}
+{"blockHeight":2882,"level":"info","message":"Adding block to chain","service":"forge-mini-chain","timestamp":"2025-09-24T06:42:11.352Z","txCount":0}
+{"blockHeight":2882,"gasUsed":"0","level":"info","message":"Block added successfully","poolSize":0,"service":"forge-mini-chain","timestamp":"2025-09-24T06:42:11.360Z","txCount":0}
+{"blockHeight":2883,"gasUsed":"0","level":"info","message":"Block built","service":"forge-mini-chain","timestamp":"2025-09-24T06:42:11.861Z","txCount":0}
+{"blockHeight":2883,"level":"info","message":"Adding block to chain","service":"forge-mini-chain","timestamp":"2025-09-24T06:42:11.865Z","txCount":0}
+{"blockHeight":2883,"gasUsed":"0","level":"info","message":"Block added successfully","poolSize":0,"service":"forge-mini-chain","timestamp":"2025-09-24T06:42:11.887Z","txCount":0}
+{"blockHeight":2884,"gasUsed":"0","level":"info","message":"Block built","service":"forge-mini-chain","timestamp":"2025-09-24T06:42:12.371Z","txCount":0}
+{"blockHeight":2884,"level":"info","message":"Adding block to chain","service":"forge-mini-chain","timestamp":"2025-09-24T06:42:12.378Z","txCount":0}
+{"blockHeight":2884,"gasUsed":"0","level":"info","message":"Block added successfully","poolSize":0,"service":"forge-mini-chain","timestamp":"2025-09-24T06:42:12.392Z","txCount":0}
+{"blockHeight":2885,"gasUsed":"0","level":"info","message":"Block built","service":"forge-mini-chain","timestamp":"2025-09-24T06:42:12.879Z","txCount":0}
+{"blockHeight":2885,"level":"info","message":"Adding block to chain","service":"forge-mini-chain","timestamp":"2025-09-24T06:42:12.890Z","txCount":0}
+{"blockHeight":2885,"gasUsed":"0","level":"info","message":"Block added successfully","poolSize":0,"service":"forge-mini-chain","timestamp":"2025-09-24T06:42:12.901Z","txCount":0}
+{"blockHeight":2886,"gasUsed":"0","level":"info","message":"Block built","service":"forge-mini-chain","timestamp":"2025-09-24T06:42:13.382Z","txCount":0}
+{"blockHeight":2886,"level":"info","message":"Adding block to chain","service":"forge-mini-chain","timestamp":"2025-09-24T06:42:13.388Z","txCount":0}
+{"blockHeight":2886,"gasUsed":"0","level":"info","message":"Block added successfully","poolSize":0,"service":"forge-mini-chain","timestamp":"2025-09-24T06:42:13.392Z","txCount":0}
+{"blockHeight":2887,"gasUsed":"0","level":"info","message":"Block built","service":"forge-mini-chain","timestamp":"2025-09-24T06:42:13.887Z","txCount":0}
+{"blockHeight":2887,"level":"info","message":"Adding block to chain","service":"forge-mini-chain","timestamp":"2025-09-24T06:42:13.890Z","txCount":0}
+{"blockHeight":2887,"gasUsed":"0","level":"info","message":"Block added successfully","poolSize":0,"service":"forge-mini-chain","timestamp":"2025-09-24T06:42:13.893Z","txCount":0}
+{"blockHeight":2888,"gasUsed":"0","level":"info","message":"Block built","service":"forge-mini-chain","timestamp":"2025-09-24T06:42:14.408Z","txCount":0}
+{"blockHeight":2888,"level":"info","message":"Adding block to chain","service":"forge-mini-chain","timestamp":"2025-09-24T06:42:14.426Z","txCount":0}
+{"blockHeight":2888,"gasUsed":"0","level":"info","message":"Block added successfully","poolSize":0,"service":"forge-mini-chain","timestamp":"2025-09-24T06:42:14.456Z","txCount":0}
+{"blockHeight":2889,"gasUsed":"0","level":"info","message":"Block built","service":"forge-mini-chain","timestamp":"2025-09-24T06:42:14.911Z","txCount":0}
+{"blockHeight":2889,"level":"info","message":"Adding block to chain","service":"forge-mini-chain","timestamp":"2025-09-24T06:42:14.942Z","txCount":0}
+{"blockHeight":2889,"gasUsed":"0","level":"info","message":"Block added successfully","poolSize":0,"service":"forge-mini-chain","timestamp":"2025-09-24T06:42:15.021Z","txCount":0}
+{"blockHeight":2890,"gasUsed":"0","level":"info","message":"Block built","service":"forge-mini-chain","timestamp":"2025-09-24T06:42:15.426Z","txCount":0}
+{"blockHeight":2890,"level":"info","message":"Adding block to chain","service":"forge-mini-chain","timestamp":"2025-09-24T06:42:15.494Z","txCount":0}
+{"blockHeight":2890,"gasUsed":"0","level":"info","message":"Block added successfully","poolSize":0,"service":"forge-mini-chain","timestamp":"2025-09-24T06:42:15.641Z","txCount":0}
+{"blockHeight":2891,"gasUsed":"0","level":"info","message":"Block built","service":"forge-mini-chain","timestamp":"2025-09-24T06:42:15.946Z","txCount":0}
+{"blockHeight":2891,"level":"info","message":"Adding block to chain","service":"forge-mini-chain","timestamp":"2025-09-24T06:42:16.013Z","txCount":0}
+{"blockHeight":2891,"gasUsed":"0","level":"info","message":"Block added successfully","poolSize":0,"service":"forge-mini-chain","timestamp":"2025-09-24T06:42:16.124Z","txCount":0}
+{"blockHeight":2892,"gasUsed":"0","level":"info","message":"Block built","service":"forge-mini-chain","timestamp":"2025-09-24T06:42:16.462Z","txCount":0}
+{"blockHeight":2892,"level":"info","message":"Adding block to chain","service":"forge-mini-chain","timestamp":"2025-09-24T06:42:16.499Z","txCount":0}
+{"blockHeight":2892,"gasUsed":"0","level":"info","message":"Block added successfully","poolSize":0,"service":"forge-mini-chain","timestamp":"2025-09-24T06:42:16.649Z","txCount":0}
+{"blockHeight":2893,"gasUsed":"0","level":"info","message":"Block built","service":"forge-mini-chain","timestamp":"2025-09-24T06:42:16.969Z","txCount":0}
+{"blockHeight":2893,"level":"info","message":"Adding block to chain","service":"forge-mini-chain","timestamp":"2025-09-24T06:42:16.985Z","txCount":0}
+{"blockHeight":2893,"gasUsed":"0","level":"info","message":"Block added successfully","poolSize":0,"service":"forge-mini-chain","timestamp":"2025-09-24T06:42:17.067Z","txCount":0}
+{"blockHeight":2894,"gasUsed":"0","level":"info","message":"Block built","service":"forge-mini-chain","timestamp":"2025-09-24T06:42:17.475Z","txCount":0}
+{"blockHeight":2894,"level":"info","message":"Adding block to chain","service":"forge-mini-chain","timestamp":"2025-09-24T06:42:17.477Z","txCount":0}
+{"blockHeight":2894,"gasUsed":"0","level":"info","message":"Block added successfully","poolSize":0,"service":"forge-mini-chain","timestamp":"2025-09-24T06:42:17.484Z","txCount":0}
+{"blockHeight":2895,"gasUsed":"0","level":"info","message":"Block built","service":"forge-mini-chain","timestamp":"2025-09-24T06:42:17.992Z","txCount":0}
+{"blockHeight":2895,"level":"info","message":"Adding block to chain","service":"forge-mini-chain","timestamp":"2025-09-24T06:42:18.010Z","txCount":0}
+{"blockHeight":2895,"gasUsed":"0","level":"info","message":"Block added successfully","poolSize":0,"service":"forge-mini-chain","timestamp":"2025-09-24T06:42:18.059Z","txCount":0}
+{"blockHeight":2896,"gasUsed":"0","level":"info","message":"Block built","service":"forge-mini-chain","timestamp":"2025-09-24T06:42:18.500Z","txCount":0}
+{"blockHeight":2896,"level":"info","message":"Adding block to chain","service":"forge-mini-chain","timestamp":"2025-09-24T06:42:18.503Z","txCount":0}
+{"blockHeight":2896,"gasUsed":"0","level":"info","message":"Block added successfully","poolSize":0,"service":"forge-mini-chain","timestamp":"2025-09-24T06:42:18.504Z","txCount":0}
+{"blockHeight":2897,"gasUsed":"0","level":"info","message":"Block built","service":"forge-mini-chain","timestamp":"2025-09-24T06:42:19.004Z","txCount":0}
+{"blockHeight":2897,"level":"info","message":"Adding block to chain","service":"forge-mini-chain","timestamp":"2025-09-24T06:42:19.011Z","txCount":0}
+{"blockHeight":2897,"gasUsed":"0","level":"info","message":"Block added successfully","poolSize":0,"service":"forge-mini-chain","timestamp":"2025-09-24T06:42:19.018Z","txCount":0}
+{"blockHeight":2898,"gasUsed":"0","level":"info","message":"Block built","service":"forge-mini-chain","timestamp":"2025-09-24T06:42:19.509Z","txCount":0}
+{"blockHeight":2898,"level":"info","message":"Adding block to chain","service":"forge-mini-chain","timestamp":"2025-09-24T06:42:19.512Z","txCount":0}
+{"blockHeight":2898,"gasUsed":"0","level":"info","message":"Block added successfully","poolSize":0,"service":"forge-mini-chain","timestamp":"2025-09-24T06:42:19.513Z","txCount":0}
+{"blockHeight":2899,"gasUsed":"0","level":"info","message":"Block built","service":"forge-mini-chain","timestamp":"2025-09-24T06:42:20.010Z","txCount":0}
+{"blockHeight":2899,"level":"info","message":"Adding block to chain","service":"forge-mini-chain","timestamp":"2025-09-24T06:42:20.016Z","txCount":0}
+{"blockHeight":2899,"gasUsed":"0","level":"info","message":"Block added successfully","poolSize":0,"service":"forge-mini-chain","timestamp":"2025-09-24T06:42:20.029Z","txCount":0}
+{"blockHeight":2900,"gasUsed":"0","level":"info","message":"Block built","service":"forge-mini-chain","timestamp":"2025-09-24T06:42:20.513Z","txCount":0}
+{"blockHeight":2900,"level":"info","message":"Adding block to chain","service":"forge-mini-chain","timestamp":"2025-09-24T06:42:20.519Z","txCount":0}
+{"blockHeight":2900,"gasUsed":"0","level":"info","message":"Block added successfully","poolSize":0,"service":"forge-mini-chain","timestamp":"2025-09-24T06:42:20.525Z","txCount":0}
+{"blockHeight":2901,"gasUsed":"0","level":"info","message":"Block built","service":"forge-mini-chain","timestamp":"2025-09-24T06:42:21.013Z","txCount":0}
+{"blockHeight":2901,"level":"info","message":"Adding block to chain","service":"forge-mini-chain","timestamp":"2025-09-24T06:42:21.021Z","txCount":0}
+{"blockHeight":2901,"gasUsed":"0","level":"info","message":"Block added successfully","poolSize":0,"service":"forge-mini-chain","timestamp":"2025-09-24T06:42:21.026Z","txCount":0}
+{"blockHeight":2902,"gasUsed":"0","level":"info","message":"Block built","service":"forge-mini-chain","timestamp":"2025-09-24T06:42:21.521Z","txCount":0}
+{"blockHeight":2902,"level":"info","message":"Adding block to chain","service":"forge-mini-chain","timestamp":"2025-09-24T06:42:21.523Z","txCount":0}
+{"blockHeight":2902,"gasUsed":"0","level":"info","message":"Block added successfully","poolSize":0,"service":"forge-mini-chain","timestamp":"2025-09-24T06:42:21.525Z","txCount":0}
+{"blockHeight":2903,"gasUsed":"0","level":"info","message":"Block built","service":"forge-mini-chain","timestamp":"2025-09-24T06:42:22.027Z","txCount":0}
+{"blockHeight":2903,"level":"info","message":"Adding block to chain","service":"forge-mini-chain","timestamp":"2025-09-24T06:42:22.030Z","txCount":0}
+{"blockHeight":2903,"gasUsed":"0","level":"info","message":"Block added successfully","poolSize":0,"service":"forge-mini-chain","timestamp":"2025-09-24T06:42:22.032Z","txCount":0}
+{"blockHeight":2904,"gasUsed":"0","level":"info","message":"Block built","service":"forge-mini-chain","timestamp":"2025-09-24T06:42:22.535Z","txCount":0}
+{"blockHeight":2904,"level":"info","message":"Adding block to chain","service":"forge-mini-chain","timestamp":"2025-09-24T06:42:22.538Z","txCount":0}
+{"blockHeight":2904,"gasUsed":"0","level":"info","message":"Block added successfully","poolSize":0,"service":"forge-mini-chain","timestamp":"2025-09-24T06:42:22.541Z","txCount":0}
+{"blockHeight":2905,"gasUsed":"0","level":"info","message":"Block built","service":"forge-mini-chain","timestamp":"2025-09-24T06:42:23.044Z","txCount":0}
+{"blockHeight":2905,"level":"info","message":"Adding block to chain","service":"forge-mini-chain","timestamp":"2025-09-24T06:42:23.049Z","txCount":0}
+{"blockHeight":2905,"gasUsed":"0","level":"info","message":"Block added successfully","poolSize":0,"service":"forge-mini-chain","timestamp":"2025-09-24T06:42:23.057Z","txCount":0}
+{"blockHeight":2906,"gasUsed":"0","level":"info","message":"Block built","service":"forge-mini-chain","timestamp":"2025-09-24T06:42:23.546Z","txCount":0}
+{"blockHeight":2906,"level":"info","message":"Adding block to chain","service":"forge-mini-chain","timestamp":"2025-09-24T06:42:23.600Z","txCount":0}
+{"blockHeight":2906,"gasUsed":"0","level":"info","message":"Block added successfully","poolSize":0,"service":"forge-mini-chain","timestamp":"2025-09-24T06:42:23.638Z","txCount":0}
+{"blockHeight":2907,"gasUsed":"0","level":"info","message":"Block built","service":"forge-mini-chain","timestamp":"2025-09-24T06:42:24.062Z","txCount":0}
+{"blockHeight":2907,"level":"info","message":"Adding block to chain","service":"forge-mini-chain","timestamp":"2025-09-24T06:42:24.076Z","txCount":0}
+{"blockHeight":2907,"gasUsed":"0","level":"info","message":"Block added successfully","poolSize":0,"service":"forge-mini-chain","timestamp":"2025-09-24T06:42:24.134Z","txCount":0}
+{"blockHeight":2908,"gasUsed":"0","level":"info","message":"Block built","service":"forge-mini-chain","timestamp":"2025-09-24T06:42:24.572Z","txCount":0}
+{"blockHeight":2908,"level":"info","message":"Adding block to chain","service":"forge-mini-chain","timestamp":"2025-09-24T06:42:24.576Z","txCount":0}
+{"blockHeight":2908,"gasUsed":"0","level":"info","message":"Block added successfully","poolSize":0,"service":"forge-mini-chain","timestamp":"2025-09-24T06:42:24.579Z","txCount":0}
+{"blockHeight":2909,"gasUsed":"0","level":"info","message":"Block built","service":"forge-mini-chain","timestamp":"2025-09-24T06:42:25.083Z","txCount":0}
+{"blockHeight":2909,"level":"info","message":"Adding block to chain","service":"forge-mini-chain","timestamp":"2025-09-24T06:42:25.087Z","txCount":0}
+{"blockHeight":2909,"gasUsed":"0","level":"info","message":"Block added successfully","poolSize":0,"service":"forge-mini-chain","timestamp":"2025-09-24T06:42:25.100Z","txCount":0}
+{"blockHeight":2910,"gasUsed":"0","level":"info","message":"Block built","service":"forge-mini-chain","timestamp":"2025-09-24T06:42:25.583Z","txCount":0}
+{"blockHeight":2910,"level":"info","message":"Adding block to chain","service":"forge-mini-chain","timestamp":"2025-09-24T06:42:25.586Z","txCount":0}
+{"blockHeight":2910,"gasUsed":"0","level":"info","message":"Block added successfully","poolSize":0,"service":"forge-mini-chain","timestamp":"2025-09-24T06:42:25.604Z","txCount":0}
+{"blockHeight":2911,"gasUsed":"0","level":"info","message":"Block built","service":"forge-mini-chain","timestamp":"2025-09-24T06:42:26.092Z","txCount":0}
+{"blockHeight":2911,"level":"info","message":"Adding block to chain","service":"forge-mini-chain","timestamp":"2025-09-24T06:42:26.095Z","txCount":0}
+{"blockHeight":2911,"gasUsed":"0","level":"info","message":"Block added successfully","poolSize":0,"service":"forge-mini-chain","timestamp":"2025-09-24T06:42:26.097Z","txCount":0}
+{"blockHeight":2912,"gasUsed":"0","level":"info","message":"Block built","service":"forge-mini-chain","timestamp":"2025-09-24T06:42:26.607Z","txCount":0}
+{"blockHeight":2912,"level":"info","message":"Adding block to chain","service":"forge-mini-chain","timestamp":"2025-09-24T06:42:26.615Z","txCount":0}
+{"blockHeight":2912,"gasUsed":"0","level":"info","message":"Block added successfully","poolSize":0,"service":"forge-mini-chain","timestamp":"2025-09-24T06:42:26.627Z","txCount":0}
+{"blockHeight":2913,"gasUsed":"0","level":"info","message":"Block built","service":"forge-mini-chain","timestamp":"2025-09-24T06:42:27.119Z","txCount":0}
+{"blockHeight":2913,"level":"info","message":"Adding block to chain","service":"forge-mini-chain","timestamp":"2025-09-24T06:42:27.126Z","txCount":0}
+{"blockHeight":2913,"gasUsed":"0","level":"info","message":"Block added successfully","poolSize":0,"service":"forge-mini-chain","timestamp":"2025-09-24T06:42:27.131Z","txCount":0}
+{"blockHeight":2914,"gasUsed":"0","level":"info","message":"Block built","service":"forge-mini-chain","timestamp":"2025-09-24T06:42:27.627Z","txCount":0}
+{"blockHeight":2914,"level":"info","message":"Adding block to chain","service":"forge-mini-chain","timestamp":"2025-09-24T06:42:27.630Z","txCount":0}
+{"blockHeight":2914,"gasUsed":"0","level":"info","message":"Block added successfully","poolSize":0,"service":"forge-mini-chain","timestamp":"2025-09-24T06:42:27.632Z","txCount":0}
+{"blockHeight":2915,"gasUsed":"0","level":"info","message":"Block built","service":"forge-mini-chain","timestamp":"2025-09-24T06:42:28.142Z","txCount":0}
+{"blockHeight":2915,"level":"info","message":"Adding block to chain","service":"forge-mini-chain","timestamp":"2025-09-24T06:42:28.148Z","txCount":0}
+{"blockHeight":2915,"gasUsed":"0","level":"info","message":"Block added successfully","poolSize":0,"service":"forge-mini-chain","timestamp":"2025-09-24T06:42:28.152Z","txCount":0}
+{"blockHeight":2916,"gasUsed":"0","level":"info","message":"Block built","service":"forge-mini-chain","timestamp":"2025-09-24T06:42:28.651Z","txCount":0}
+{"blockHeight":2916,"level":"info","message":"Adding block to chain","service":"forge-mini-chain","timestamp":"2025-09-24T06:42:28.654Z","txCount":0}
+{"blockHeight":2916,"gasUsed":"0","level":"info","message":"Block added successfully","poolSize":0,"service":"forge-mini-chain","timestamp":"2025-09-24T06:42:28.656Z","txCount":0}
+{"blockHeight":2917,"gasUsed":"0","level":"info","message":"Block built","service":"forge-mini-chain","timestamp":"2025-09-24T06:42:29.172Z","txCount":0}
+{"blockHeight":2917,"level":"info","message":"Adding block to chain","service":"forge-mini-chain","timestamp":"2025-09-24T06:42:29.178Z","txCount":0}
+{"blockHeight":2917,"gasUsed":"0","level":"info","message":"Block added successfully","poolSize":0,"service":"forge-mini-chain","timestamp":"2025-09-24T06:42:29.189Z","txCount":0}
+{"blockHeight":2918,"gasUsed":"0","level":"info","message":"Block built","service":"forge-mini-chain","timestamp":"2025-09-24T06:42:29.680Z","txCount":0}
+{"blockHeight":2918,"level":"info","message":"Adding block to chain","service":"forge-mini-chain","timestamp":"2025-09-24T06:42:29.730Z","txCount":0}
+{"blockHeight":2918,"gasUsed":"0","level":"info","message":"Block added successfully","poolSize":0,"service":"forge-mini-chain","timestamp":"2025-09-24T06:42:29.814Z","txCount":0}
+{"blockHeight":2919,"gasUsed":"0","level":"info","message":"Block built","service":"forge-mini-chain","timestamp":"2025-09-24T06:42:30.176Z","txCount":0}
+{"blockHeight":2919,"level":"info","message":"Adding block to chain","service":"forge-mini-chain","timestamp":"2025-09-24T06:42:30.181Z","txCount":0}
+{"blockHeight":2919,"gasUsed":"0","level":"info","message":"Block added successfully","poolSize":0,"service":"forge-mini-chain","timestamp":"2025-09-24T06:42:30.183Z","txCount":0}
