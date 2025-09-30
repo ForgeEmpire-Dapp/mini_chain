@@ -65,7 +65,7 @@ export class TransactionAgent extends BaseAgent {
 
     for (const tx of plan.transactions) {
       try {
-        // In a real implementation, you would need to sign the transaction
+        // In a full implementation, you would need to sign the transaction
         // This is a simplified example
         const transaction = {
           tx: {
